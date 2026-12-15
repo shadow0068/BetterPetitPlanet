@@ -2,6 +2,12 @@
 
 免費的《星布谷地》Windows 小助手，支援自動澆花、砍樹與拾取。
 
+## 授權與禁止轉售
+
+本專案採用 [免費使用及禁止轉售授權條款 1.0](LICENSE)：允許免費使用、研究、修改及免費分享；禁止販售原版、修改版，或收費提供下載、會員取得管道及啟用資格。企業內部使用、影片／直播營利及與軟體取得權分開的服務，不會僅因具有收入而被禁止；詳見完整條款。
+
+條款公布於 **2026-12-15**，適用於明確附帶或引用它的發行副本。v1.2.6、v1.2.7 已補上說明與授權附件；補充不追溯撤銷先前合法取得的權利。詳見 [舊版授權說明](LICENSING.md)。第三方元件保留 [原有授權](THIRD_PARTY_NOTICES.md)。這是自訂授權，不是 OSI 認可的開源授權。
+
 ## 下載
 
 前往 [Releases](https://github.com/shadow0068/BetterPetitPlanet/releases) 下載 `betterpetit.exe`。目前正式版為 [v1.2.7](https://github.com/shadow0068/BetterPetitPlanet/releases/tag/v1.2.7)。
