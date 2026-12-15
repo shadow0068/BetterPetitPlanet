@@ -4,7 +4,7 @@
 
 ## 下載
 
-前往 [Releases](https://github.com/shadow0068/BetterPetitPlanet/releases) 下載 `betterpetit.exe`。目前正式版為 [v1.2.6](https://github.com/shadow0068/BetterPetitPlanet/releases/tag/v1.2.6)。
+前往 [Releases](https://github.com/shadow0068/BetterPetitPlanet/releases) 下載 `betterpetit.exe`。目前正式版為 [v1.2.7](https://github.com/shadow0068/BetterPetitPlanet/releases/tag/v1.2.7)。
 
 ## 使用方式
 
@@ -22,14 +22,16 @@
 
 更新時重新執行助手即可檢查版本。若遊戲已載入舊版助手，請完整退出並重開遊戲，再執行新版。
 
-程式會在需要時補上同資料夾的 `betterpetit-keepalive.bat`，供子工作視窗使用。
+本版已移除自動產生 BAT 的功能；既有 BAT 檔案會保留。
 
-## v1.2.6 更新重點
+## v1.2.7 更新重點
 
-- 優化拾取站位、朝向與互動觸發物，優先處理可一次涵蓋更多物品的位置。
-- 增加半格站位，改善角色停在物品群邊緣的情況。
-- 改善拾取啟動、單件／範圍互動判斷及未收到確認時的一次補按。
-- 修正面板讀取例外被誤判為場景切換，造成停止與清空進度的問題。
+- 移除啟動時自動建立或補回 BAT 的功能，以及相關內嵌範本與提示。
+- 在啟動視窗新增 Discord 伺服器連結。
+
+## Discord
+
+[加入 Discord 伺服器](https://discord.gg/rMThU8r894)
 
 ## 免費聲明
 
