@@ -10,11 +10,11 @@
 
 ## 下載
 
-前往 [Releases](https://github.com/shadow0068/BetterPetitPlanet/releases) 下載 `betterpetit.exe`。目前正式版為 [v1.2.7.1](https://github.com/shadow0068/BetterPetitPlanet/releases/tag/v1.2.7.1)。
+前往 [Releases](https://github.com/shadow0068/BetterPetitPlanet/releases) 下載 `betterpetit.exe`。目前正式版為 [v1.2.8](https://github.com/shadow0068/BetterPetitPlanet/releases/tag/v1.2.8)。
 
 ## 使用方式
 
-1. 從 HoYoPlay 啟動遊戲，進入場景。
+1. 從官方啟動器啟動 CN 或 OS 遊戲，進入場景。目前支援已核對的 CNRELWin1.0.0／OSRELWin1.0.0。
 2. 執行 `betterpetit.exe`，依程式畫面完成驗證。尚未取得授權時，加入 [Discord](https://discord.gg/rMThU8r894)，到 `ticket-open` 頻道開單並貼上已自動複製的機器碼；作者核准後按 Enter 重新確認。
 3. 點選「澆花／砍樹／拾取」選擇模式，再按 F8 開始。
 
@@ -30,11 +30,15 @@
 
 本版已移除自動產生 BAT 的功能；既有 BAT 檔案會保留。
 
-## v1.2.7.1 更新重點
+## v1.2.8 更新重點
 
-- 未授權、授權到期或已停用時，顯示 Discord 邀請與 `ticket-open` 開單步驟，並保留機器碼自動複製與 Enter 重試。
-- 啟動畫面、小面板、檔案版本及發布工具支援 `1.2.7.1` 四段版本號。
-- 隨附免費使用及禁止轉售條款，以及第三方授權聲明。
+- 同一個 EXE 自動辨識 CN／OS 1.0.0，恢復簽章自動更新。
+- 拾取先對準面前可互動的物品，再比較整批原生範圍的待拾取數量；抵達後重讀朝向與互動許可。
+- 保留單件短按 F、多件長按 F，以及免費使用的開單授權流程。
+
+CN／OS 檔案辨識及 106/106 拾取離線測試通過。使用者僅在先前的 CN 相容版實測拾取；本次站位調整、CN 澆花／砍樹及 OS 操作仍待遊戲內驗證。
+
+先前停用自動更新的 CN／OS 測試版須先手動下載本版；之後恢復自動更新。
 
 ## Discord
 
