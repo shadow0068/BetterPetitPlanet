@@ -10,12 +10,12 @@
 
 ## 下載
 
-前往 [Releases](https://github.com/shadow0068/BetterPetitPlanet/releases) 下載 `betterpetit.exe`。目前正式版為 [v1.2.7](https://github.com/shadow0068/BetterPetitPlanet/releases/tag/v1.2.7)。
+前往 [Releases](https://github.com/shadow0068/BetterPetitPlanet/releases) 下載 `betterpetit.exe`。目前正式版為 [v1.2.7.1](https://github.com/shadow0068/BetterPetitPlanet/releases/tag/v1.2.7.1)。
 
 ## 使用方式
 
 1. 從 HoYoPlay 啟動遊戲，進入場景。
-2. 執行 `betterpetit.exe`，依程式畫面完成驗證。
+2. 執行 `betterpetit.exe`，依程式畫面完成驗證。尚未取得授權時，加入 [Discord](https://discord.gg/rMThU8r894)，到 `ticket-open` 頻道開單並貼上已自動複製的機器碼；作者核准後按 Enter 重新確認。
 3. 點選「澆花／砍樹／拾取」選擇模式，再按 F8 開始。
 
 | 操作 | 功能 |
@@ -30,10 +30,11 @@
 
 本版已移除自動產生 BAT 的功能；既有 BAT 檔案會保留。
 
-## v1.2.7 更新重點
+## v1.2.7.1 更新重點
 
-- 移除啟動時自動建立或補回 BAT 的功能，以及相關內嵌範本與提示。
-- 在啟動視窗新增 Discord 伺服器連結。
+- 未授權、授權到期或已停用時，顯示 Discord 邀請與 `ticket-open` 開單步驟，並保留機器碼自動複製與 Enter 重試。
+- 啟動畫面、小面板、檔案版本及發布工具支援 `1.2.7.1` 四段版本號。
+- 隨附免費使用及禁止轉售條款，以及第三方授權聲明。
 
 ## Discord
 
