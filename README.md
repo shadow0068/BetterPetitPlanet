@@ -1,6 +1,6 @@
 # Better PetitPlanet
 
-免費的《星布谷地》Windows 小助手，支援自動澆花、砍樹與拾取。
+免費的《星布谷地》Windows 小助手，支援自動澆水、砍樹與拾取。
 
 ## 授權與禁止轉售
 
@@ -10,13 +10,13 @@
 
 ## 下載
 
-前往 [Releases](https://github.com/shadow0068/BetterPetitPlanet/releases) 下載 `betterpetit.exe`。目前正式版為 [v1.2.8](https://github.com/shadow0068/BetterPetitPlanet/releases/tag/v1.2.8)。
+前往 [Releases](https://github.com/shadow0068/BetterPetitPlanet/releases) 下載 `betterpetit.exe`。目前正式版為 [v1.2.9.1](https://github.com/shadow0068/BetterPetitPlanet/releases/tag/v1.2.9.1)。
 
 ## 使用方式
 
 1. 從官方啟動器啟動 CN 或 OS 遊戲，進入場景。目前支援已核對的 CNRELWin1.0.0／OSRELWin1.0.0。
 2. 執行 `betterpetit.exe`，依程式畫面完成驗證。尚未取得授權時，加入 [Discord](https://discord.gg/rMThU8r894)，到 `ticket-open` 頻道開單並貼上已自動複製的機器碼；作者核准後按 Enter 重新確認。
-3. 點選「澆花／砍樹／拾取」選擇模式，再按 F8 開始。
+3. 點選「澆水／砍樹／拾取」選擇模式，再按 F8 開始。
 
 | 操作 | 功能 |
 | --- | --- |
@@ -30,15 +30,16 @@
 
 本版已移除自動產生 BAT 的功能；既有 BAT 檔案會保留。
 
-## v1.2.8 更新重點
+## v1.2.9.1 更新重點
 
-- 同一個 EXE 自動辨識 CN／OS 1.0.0，恢復簽章自動更新。
-- 拾取先對準面前可互動的物品，再比較整批原生範圍的待拾取數量；抵達後重讀朝向與互動許可。
-- 保留單件短按 F、多件長按 F，以及免費使用的開單授權流程。
+- 澆水包含花株及遊戲判定可澆的農田作物，已澆或無法受益的作物不重複處理。
+- 拾取會自動換鏟子挖掘埋藏礦點，原地填平同一格坑洞後切回空手。
+- 遊戲已判定為平地時不再挖一次；填坑提交後不連續重按。
+- 保留石堆採礦、秀珍菇拾取修正、免費授權、CN／OS 1.0.0 辨識與簽章自動更新。
 
-CN／OS 檔案辨識及 106/106 拾取離線測試通過。使用者僅在先前的 CN 相容版實測拾取；本次站位調整、CN 澆花／砍樹及 OS 操作仍待遊戲內驗證。
+使用者已確認前一測試版的作物澆水、隕石礦挖掘與拾取正常。新增填坑步驟已通過離線測試，尚待遊戲內確認；CN／OS 各模式的完整實測範圍仍有限。
 
-先前停用自動更新的 CN／OS 測試版須先手動下載本版；之後恢復自動更新。
+先前停用自動更新的 CN／OS 測試版須先手動下載本版；一般正式版與 v1.2.9 測試版可重新執行助手更新。
 
 ## Discord
 
